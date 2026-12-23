@@ -1,21 +1,21 @@
 # 🕷️ ScrapeOps
 
-**The right proxies for the websites you scrape.**
+**The best web scraping API or proxy for every website you scrape.**
 
-ScrapeOps aggregates proxy providers for web scraping. You get 20+ providers through one integration. We continuously test them, route each website to the best-performing option at the lowest cost, and fall back automatically when one fails.
+ScrapeOps aggregates 20+ web scraping APIs and residential proxy providers into one integration. We continuously test them, route each website to the best-performing option at the lowest cost, and switch automatically when one fails.
 
-There is no single best proxy provider, only the best one for your use case. We find it for you.
+There is no single best web scraping API or proxy provider, only the best one for each website you scrape. We find it for you.
 
 🔗 **Website:** [scrapeops.io](https://scrapeops.io)  
 📚 **Docs:** [scrapeops.io/docs](https://scrapeops.io/docs/intro/)  
-🧪 **Free Proxy Tester:** [benchmark 20+ providers on your target URL](https://scrapeops.io/proxy-providers/tester/)  
+🧪 **Free Proxy Tester:** [benchmark 20+ web scraping APIs and proxy providers on your target URL](https://scrapeops.io/proxy-providers/tester/)  
 🆕 **Product updates:** [scrapeops.io/product-updates](https://scrapeops.io/product-updates/)
 
 ---
 
-## 🔀 Our Proxy Aggregators
+## 🔀 Our Products
 
-| | Web Scraping API Aggregator | Residential Proxy Aggregator |
+| | Web Scraping API | Residential Proxy Aggregator |
 | --- | --- | --- |
 | **What it does** | Send a URL. We find the best-performing web scraping API for that website. | Connect once. We find the best residential proxy provider for your targets. |
 | **Best for** | Teams that don't want to build and maintain their own scraping infrastructure | Teams that run their own HTTP client, browser and scraping logic |
@@ -24,15 +24,13 @@ There is no single best proxy provider, only the best one for your use case. We 
 | **Free trial** | 1,000 API credits | 100 MB bandwidth |
 | **Docs** | [Quickstart](https://scrapeops.io/docs/web-scraping-proxy-api-aggregator/quickstart/) | [Overview](https://scrapeops.io/docs/residential-mobile-proxy-aggregator/overview/) |
 
-Not sure which one fits? [Compare the aggregators](https://scrapeops.io/proxy-aggregator/).
-
 ---
 
-## ⚙️ Why Use an Aggregator
+## ⚙️ Why ScrapeOps
 
-- **Integrate once.** Every provider through a single ScrapeOps integration, with one plan and one bill.
-- **Best provider per domain.** Picked from our continuous testing and monitoring.
-- **Automatic fallback.** If a provider fails, requests move to the next.
+- **Integrate once.** Every web scraping API and proxy provider through ScrapeOps, with one plan and one bill.
+- **The best option for every website.** Picked from our continuous testing and monitoring.
+- **Automatic switching.** If a proxy provider fails, requests move to the next.
 
 ---
 
