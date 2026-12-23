@@ -1,73 +1,46 @@
 # 🕷️ ScrapeOps
 
-**ScrapeOps** is a platform that makes web scraping easier to build, run, and scale.  
-It brings together proxy routing, parsing, monitoring, scheduling, and structured data so you can focus on extracting insights instead of managing tooling.
+**The best web scraping API or proxy for every website you scrape.**
+
+ScrapeOps aggregates 20+ web scraping APIs and residential proxy providers into one integration. We continuously test them, route each website to the best-performing option at the lowest cost, and switch automatically when one fails.
+
+There is no single best web scraping API or proxy provider, only the best one for each website you scrape. We find it for you.
 
 🔗 **Website:** [scrapeops.io](https://scrapeops.io)  
-📚 **Docs:** [scrapeops.io/docs](https://scrapeops.io/docs)  
+📚 **Docs:** [scrapeops.io/docs](https://scrapeops.io/docs/intro/)  
+🧪 **Free Proxy Tester:** [benchmark 20+ web scraping APIs and proxy providers on your target URL](https://scrapeops.io/proxy-providers/tester/)  
 🆕 **Product updates:** [scrapeops.io/product-updates](https://scrapeops.io/product-updates/)
 
 ---
 
-## 🚀 The ScrapeOps Platform
+## 🔀 Our Products
 
-ScrapeOps is built for developers and data teams who want **production-ready scraping infrastructure** without the headache of stitching tools together. With one platform you can:
-
-- 🧭 Route traffic through the best proxy providers
-- 🧩 Parse HTML into clean, structured data
-- 📊 Monitor scraper performance and health
-- ⏱️ Schedule and manage scraping jobs
-- 📦 Access structured APIs for popular sites
-
-All products are **API-first** and usable independently or together.
-
----
-
-## 🧰 Core Products
-
-### 🌐 Proxy API Aggregator
-Access 15+ smart proxy providers through a **single API endpoint**.  
-Automatically handles proxy selection and rotation so you never worry about blocks or bans.
-
-👉 [Proxy API Aggregator Docs](https://scrapeops.io/docs/web-scraping-proxy-api-aggregator/quickstart/)
+| | Web Scraping API | Residential Proxy Aggregator |
+| --- | --- | --- |
+| **What it does** | Send a URL. We find the best-performing web scraping API for that website. | Connect once. We find the best residential proxy provider for your targets. |
+| **Best for** | Teams that don't want to build and maintain their own scraping infrastructure | Teams that run their own HTTP client, browser and scraping logic |
+| **Includes** | Browser rendering, anti-bot bypass options, retries | Rotating or sticky sessions, country and city targeting |
+| **Billing** | Pay per successful request | Pay per GB |
+| **Free trial** | 1,000 API credits | 100 MB bandwidth |
+| **Docs** | [Quickstart](https://scrapeops.io/docs/web-scraping-proxy-api-aggregator/quickstart/) | [Overview](https://scrapeops.io/docs/residential-mobile-proxy-aggregator/overview/) |
 
 ---
 
-### 🏠📱 Residential & Mobile Proxy Aggregator
-Get residential and mobile IPs from top proxy providers with one **proxy port**.  
-Great for sites with strict anti-bot defenses.
+## ⚙️ Why ScrapeOps
 
-👉 [Residential & Mobile Proxy Docs](https://scrapeops.io/docs/residential-mobile-proxy-aggregator/overview/)
-
----
-
-### 🔍 Parser API
-Turn unstructured HTML into **structured JSON** using maintained parsers.  
-Save time on writing and fixing scraping selectors.
-
-👉 [Parser API Docs](https://scrapeops.io/parser-api/)
+- **Integrate once.** Every web scraping API and proxy provider through ScrapeOps, with one plan and one bill.
+- **The best option for every website.** Picked from our continuous testing and monitoring.
+- **Automatic switching.** If a proxy provider fails, requests move to the next.
 
 ---
 
-### 📦 Structured Data APIs
-Pull ready-made data from popular sites like Amazon, Walmart, and eBay without building your own extraction logic.
+## 🧰 Tools for the Rest of Your Scraping Stack
 
-👉 [Structured Data API Docs](https://scrapeops.io/docs/data-api/overview/) 
-
----
-
-### 📈 Monitoring & Alerts
-Track scraper runs, errors, and success rates with built-in monitoring.  
-Set alerts for failures or anomalies.
-
-👉 [Monitoring Docs](https://scrapeops.io/docs/monitoring/overview/)
-
----
-
-### ⏰ Job Scheduling & Servers
-Connect your servers, deploy code, and schedule jobs from the dashboard.
-
-👉 [Job Scheduling Docs](https://scrapeops.io/docs/servers-scheduling/overview/)
+- 📈 **[Monitoring & Scheduling](https://scrapeops.io/monitoring-scheduling/)**: see how every scraper is performing and schedule jobs on your own servers.
+- 🔍 **[Parser API](https://scrapeops.io/parser-api/)**: send the HTML of a page and get structured JSON back.
+- 📦 **[Data APIs](https://scrapeops.io/docs/data-api/overview/)**: structured JSON from popular websites through dedicated endpoints.
+- 🤖 **[AI Scraper Builder](https://scrapeops.io/ai-web-scraping-assistant/scraper-builder/)** (beta): generate scraper code from example URLs.
+- 🔌 **[MCP server](https://github.com/ScrapeOps/scrapeops-mcp-server)** and **[n8n node](https://github.com/ScrapeOps/n8n-community-node)**: use ScrapeOps from AI agents and n8n workflows.
 
 ---
 
